@@ -1,0 +1,52 @@
+{
+  "order-browse": [
+    { "sender": "user", "text": "Hi, I want to order some products" },
+    { "sender": "bot", "text": "Hello! Welcome to our store. Here are our main categories:\n\n1. Electronics\n2. Clothing\n3. Home & Kitchen\n\nWhich category would you like to browse?" },
+    { "sender": "user", "text": "Electronics please" },
+    { "sender": "bot", "text": "Great choice! Here are our top picks in Electronics:\n\nWireless Earbuds — Rs.1,499\nUSB-C Hub — Rs.2,299\nPower Bank 20000mAh — Rs.999\n\nType a product name to add it to your cart." },
+    { "sender": "user", "text": "Add earbuds to cart" },
+    { "sender": "bot", "text": "Done! Added Wireless Earbuds (Rs.1,499) to your cart.\n\nCart total: Rs.1,499\n\nType *checkout* to proceed or keep browsing." }
+  ],
+  "appointment": [
+    { "sender": "user", "text": "I'd like to book an appointment" },
+    { "sender": "bot", "text": "Sure! Which service are you looking to book?\n\n1. Consultation (45 min)\n2. Follow-up (20 min)\n3. Full Assessment (90 min)" },
+    { "sender": "user", "text": "Consultation please" },
+    { "sender": "bot", "text": "Got it — Consultation (45 min). What date works for you? Available slots this week:\n\n- Mon 23 Jun — 10:00 AM, 3:00 PM\n- Wed 25 Jun — 11:00 AM, 4:00 PM\n- Fri 27 Jun — 9:00 AM" },
+    { "sender": "user", "text": "Monday 10 AM" },
+    { "sender": "bot", "text": "Confirmed! Your appointment is booked.\n\nMonday, 23 June\n10:00 AM\nRef: APT-2847\n\nYou'll receive a reminder 24 hours before. Reply CANCEL to cancel." }
+  ],
+  "industrial-amc": [
+    { "sender": "user", "text": "Chiller unit making a grinding noise, error code E-14" },
+    { "sender": "bot", "text": "Understood. Searching manuals and past tickets for error E-14 on chiller units...\n\nFound 3 relevant resolutions. Most common cause: worn bearing in the compressor assembly." },
+    { "sender": "user", "text": "What's the fix?" },
+    { "sender": "bot", "text": "Resolution steps for E-14 (Compressor Bearing Fault):\n\n1. Power down the unit and lock out\n2. Access compressor housing (Panel B, 4 bolts)\n3. Inspect bearing #CB-7 for wear\n4. Replace with part #CHB-7-2200 if worn\n\nEstimated time: 2 hours. Is this resolved or do you need escalation?" },
+    { "sender": "user", "text": "I need escalation, bearing is seized" },
+    { "sender": "bot", "text": "Escalation ticket raised.\n\nTicket #ESC-0441\nFault: E-14, seized bearing CB-7\nSite: Auto-captured from your profile\nPriority: High\n\nAn engineer will contact you within 2 hours." }
+  ],
+  "front-desk": [
+    { "sender": "user", "text": "What are your working hours?" },
+    { "sender": "bot", "text": "Our office is open:\n\nMonday - Friday: 9:00 AM - 6:00 PM\nSaturday: 10:00 AM - 2:00 PM\nSunday: Closed\n\nIs there anything else I can help you with?" },
+    { "sender": "user", "text": "What documents do I need to bring?" },
+    { "sender": "bot", "text": "For a standard service visit, please bring:\n\n- Government-issued photo ID\n- Reference or account number\n- Any prior correspondence related to your request\n\nNeed directions to our nearest branch?" },
+    { "sender": "user", "text": "Yes please" },
+    { "sender": "bot", "text": "Our nearest branch:\n\n42, Business Park, Sector 18, Gurugram\n\nParking available. 5-minute walk from Sector 18 Metro.\n\nAnything else I can help with?" }
+  ],
+  "status-verification": [
+    { "sender": "user", "text": "I want to check my application status" },
+    { "sender": "bot", "text": "Sure! Please share your reference number or application ID and I'll pull up the latest status." },
+    { "sender": "user", "text": "APP-2024-88341" },
+    { "sender": "bot", "text": "Found it. Here's the current status for APP-2024-88341:\n\nDocument Verification — Complete\nBackground Check — Complete\nFinal Review — In Progress (est. 2-3 business days)\n\nYou'll be notified via SMS once the final review is done." },
+    { "sender": "user", "text": "Is there anything I need to submit?" },
+    { "sender": "bot", "text": "No pending submissions required from your side. Your file is complete and under review.\n\nIf you have questions, contact support at support@example.com with your reference number." }
+  ],
+  "registration-exam": [
+    { "sender": "user", "text": "I want to register for the June batch" },
+    { "sender": "bot", "text": "Welcome! Let's get you registered for the June batch.\n\nFirst, which course are you registering for?\n\n1. Foundation Course (3 months)\n2. Advanced Program (6 months)\n3. Certification Prep (45 days)" },
+    { "sender": "user", "text": "Certification Prep" },
+    { "sender": "bot", "text": "Great choice. The Certification Prep batch starts June 30.\n\nPlease enter your full name as it should appear on your certificate." },
+    { "sender": "user", "text": "Rahul Sharma" },
+    { "sender": "bot", "text": "Thank you, Rahul. A few more details:\n\n- Date of birth (DD/MM/YYYY)\n- Email address\n- Mobile number\n\nPlease share these to continue." },
+    { "sender": "user", "text": "15/04/1998, rahul@email.com, 9876543210" },
+    { "sender": "bot", "text": "Details captured. Seats available: 8 remaining.\n\nRegistration fee: Rs.4,999\n\nClick the link below to pay and confirm your seat:\npay.example.com/cert-prep-june/rahul-88\n\nYour seat is held for 30 minutes." }
+  ]
+}

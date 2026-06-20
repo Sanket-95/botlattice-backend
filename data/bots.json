@@ -1,0 +1,122 @@
+[
+  {
+    "id": "order-browse",
+    "name": "Order & Browse Bot",
+    "tagline": "Browse catalog, add to cart, and checkout — all inside WhatsApp.",
+    "description": "Customers browse your product catalog, ask for details, and complete their purchase without ever leaving WhatsApp. The bot handles item search, cart management, order confirmation, and payment link delivery in a natural conversational flow. No app download, no website login — just a message.",
+    "benefits": [
+      "Reduces cart abandonment by meeting customers on WhatsApp",
+      "Handles catalog search, quantities, and checkout in one thread",
+      "Sends order confirmation and payment links automatically"
+    ],
+    "steps": [
+      "Customer messages your WhatsApp number to browse or order",
+      "Bot presents menu categories and item details on request",
+      "Customer adds items to cart via simple message replies",
+      "Bot confirms order summary and sends a secure payment link",
+      "Customer receives confirmation and estimated delivery details"
+    ],
+    "channel": "WA",
+    "icon": "ShoppingCart"
+  },
+  {
+    "id": "appointment",
+    "name": "Appointment Bot",
+    "tagline": "Book, reschedule, or cancel appointments on WhatsApp and your website.",
+    "description": "Clients pick a service, see real-time availability, and lock in a slot — from WhatsApp or your site, whichever they prefer. The bot sends confirmation messages, 24-hour reminders, and handles rescheduling requests without any manual back-and-forth. Your calendar stays up to date automatically.",
+    "benefits": [
+      "Eliminates phone tag with self-service booking and rescheduling",
+      "Sends automatic reminders that reduce no-shows",
+      "Works on both WhatsApp and your website from the same backend"
+    ],
+    "steps": [
+      "Customer initiates via WhatsApp or the website chat widget",
+      "Bot asks for service type and preferred date and time",
+      "Available slots are shown based on live calendar data",
+      "Customer confirms, receives a booking reference immediately",
+      "Bot sends a reminder 24 hours before the appointment"
+    ],
+    "channel": "WA+WEB",
+    "icon": "Calendar"
+  },
+  {
+    "id": "industrial-amc",
+    "name": "Industrial AMC Support Bot",
+    "tagline": "Operators describe a fault — the bot diagnoses and resolves or escalates.",
+    "description": "Field operators type a fault description and the bot searches product manuals, past service tickets, and known-issue logs to surface the most relevant fix. When a fault is beyond self-service scope, the bot captures all details and raises an escalation ticket automatically. Designed for manufacturing, HVAC, and industrial AMC contracts.",
+    "benefits": [
+      "Cuts mean time to resolution by surfacing relevant fixes instantly",
+      "Reduces repeat escalations by capturing structured fault data",
+      "Works 24/7 without requiring an engineer on standby"
+    ],
+    "steps": [
+      "Operator opens the support widget on the internal or customer portal",
+      "Describes the fault in plain language — model number, symptom, error code",
+      "Bot searches manuals and past tickets for matching resolution steps",
+      "If resolved, bot logs the interaction for maintenance records",
+      "If unresolved, bot creates an escalation ticket with all captured details"
+    ],
+    "channel": "WEB",
+    "icon": "Wrench"
+  },
+  {
+    "id": "front-desk",
+    "name": "Front Desk Support Bot",
+    "tagline": "Answers hours, location, pricing, and policy questions instantly.",
+    "description": "Handle the repetitive front-desk questions your staff answers a dozen times a day — opening hours, branch locations, pricing, service policies, document requirements — via WhatsApp and your website simultaneously. The bot draws from your own business data, not a generic knowledge base, so every answer is accurate to your operation.",
+    "benefits": [
+      "Frees staff from repetitive queries during peak hours",
+      "Gives customers instant answers at any hour, including weekends",
+      "Built on your actual business data — not generic templates"
+    ],
+    "steps": [
+      "Customer messages on WhatsApp or clicks the website chat widget",
+      "Bot greets and asks what they need help with",
+      "Customer types a question in natural language",
+      "Bot retrieves the answer from your business knowledge base",
+      "Offers to connect with a human agent if the query is out of scope"
+    ],
+    "channel": "WA+WEB",
+    "icon": "Headphones"
+  },
+  {
+    "id": "status-verification",
+    "name": "Status & Verification Bot",
+    "tagline": "Enter a reference ID — get a live status update instantly.",
+    "description": "Customers enter their application, order, or document reference number and the bot returns a real-time status update pulled from your system. Works for document verification, loan applications, service requests, and any process with a reference number and trackable states. No login portals, no hold queues.",
+    "benefits": [
+      "Eliminates status inquiry calls and emails entirely",
+      "Returns live data from your system, not a canned response",
+      "Works on WhatsApp and web, covering every customer channel"
+    ],
+    "steps": [
+      "Customer initiates on WhatsApp or the website widget",
+      "Bot asks for the reference ID or application number",
+      "Customer provides the number via a simple text reply",
+      "Bot queries your database and returns the current status",
+      "Provides next steps or contact details if follow-up is needed"
+    ],
+    "channel": "WA+WEB",
+    "icon": "CheckCircle"
+  },
+  {
+    "id": "registration-exam",
+    "name": "Registration & Exam Bot",
+    "tagline": "Guided registration for courses, classes, and exams — with confirmations.",
+    "description": "Walks candidates through a structured registration process: collecting details, validating eligibility, processing fees, and issuing confirmation. Built for coaching centres, certification bodies, universities, and competitive exam authorities. The bot handles seat allocation logic and sends reminders before the exam date.",
+    "benefits": [
+      "Handles high registration volumes without staff overhead",
+      "Validates eligibility criteria before accepting a submission",
+      "Sends structured confirmations and pre-exam reminders automatically"
+    ],
+    "steps": [
+      "Candidate opens the registration widget on the institution's website",
+      "Bot collects personal details, course selection, and eligibility proof",
+      "Validates entries and checks for available seats in real time",
+      "Generates a fee payment link and awaits confirmation",
+      "Issues a registration confirmation and hall ticket on successful payment"
+    ],
+    "channel": "WEB",
+    "icon": "ClipboardList"
+  }
+]
